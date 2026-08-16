@@ -293,3 +293,22 @@ README.md            this file
 
 The APK project files (`roadtools-apk/`) are **not** modified by this package —
 the shared modules are copies.
+
+---
+
+## Credits & Acknowledgements
+
+This project builds on the excellent open-source work of the Azure AD research
+community. Without the following projects this tool would not exist:
+
+- **[ROADtools](https://github.com/dirkjanm/ROADtools)** by **Dirk-jan Mollema**
+  (`roadlib`, `roadrecon`, `roadtx`) — the core library that powers `auth`,
+  `gather`, `gui`, and all PRT crypto/flow handling. MIT licensed.
+- The **RoadRecon Android app** concept and shared Python logic
+  (`roadrecon_runner.py`, `dummy_data.py`) — originally bundled into the APK
+  via Chaquopy, adapted here for PC as a standalone CLI.
+- The **roadtx-cdp** injection kit (`cdp_inject.py`, `remote_inject.py`,
+  `scan_cdp.py`, `cdp_common.py`) for CDP-based PRT session injection.
+
+All third-party components are used under their respective licenses. This
+repository is distributed under the MIT license — see `LICENSE`.
