@@ -1,0 +1,25 @@
+# Secrets / state — never commit
+.roadtools_auth
+*.prt
+prt_origin.txt
+device.pem
+device.key
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
